@@ -50,5 +50,11 @@ pipeline {
                 echo 'Task: Deploy application to production EC2'
             }
         }
+
+        stage('Verify Pipeline') {
+            steps {
+                echo 'The pipeline ran successfully!'
+            }
+        }
     }
 }
